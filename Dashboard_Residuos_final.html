@@ -392,3 +392,121 @@
           </tr>
         </tbody>
       </table>
+    </div>
+  </section>
+
+  <section class="methodology-note">
+    <strong>Nota Metodológica:</strong> Por rigor analítico, não foram efetuadas conversões entre quilogramas (kg) e metros cúbicos (m³). A evolução da redução de resíduos indiferenciados baseia-se exclusivamente nos registos em <strong>kg</strong> dos SIEs, enquanto a valorização de recicláveis acompanha as guias oficiais da Veolia em <strong>m³</strong> (mantendo-se o registo interno da prensa em kg do 1.º Trimestre apenas como referência basal histórica).
+  </section>
+
+</main>
+
+<footer>
+  PMCQCE · NP 1/V/H · Agenda 2030 ONU (ODS 3 e ODS 12)<br />
+  Serviço de Oncologia Médica e Cuidados Paliativos · Unidade Local de Saúde do Algarve (Unidade Hospitalar de Faro)
+</footer>
+
+<script>
+  const ctx1 = document.getElementById('chartGrupo12').getContext('2d');
+  new Chart(ctx1, {
+    type: 'line',
+    data: {
+      labels: ['Jan', 'Fev', 'Mar', 'Abr', 'Mai', 'Jun', 'Jul', 'Ago', 'Set'],
+      datasets: [
+        {
+          label: 'Grupo I/II (kg/mês)',
+          data: [1608.9, 1600.4, 1575.6, 1578.8, 1571.8, 1540.3, 1515.9, 1396.3, 1314.0],
+          borderColor: '#15803d',
+          backgroundColor: 'rgba(21, 128, 61, 0.12)',
+          borderWidth: 3,
+          pointBackgroundColor: '#15803d',
+          pointRadius: 5,
+          fill: true,
+          tension: 0.25
+        },
+        {
+          label: 'Média Mensal por Trimestre (kg)',
+          data: [1595.0, 1595.0, 1595.0, 1563.6, 1563.6, 1563.6, 1408.7, 1408.7, 1408.7],
+          borderColor: '#64748b',
+          borderWidth: 2,
+          borderDash: [4, 4],
+          pointRadius: 4,
+          pointBackgroundColor: '#64748b',
+          stepped: true,
+          fill: false
+        },
+        {
+          label: 'Meta −10% (1.435,5 kg)',
+          data: Array(9).fill(1435.5),
+          borderColor: '#b91c1c',
+          borderWidth: 2,
+          borderDash: [8, 5],
+          pointRadius: 0,
+          fill: false
+        }
+      ]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      scales: {
+        y: {
+          min: 1200,
+          max: 1700,
+          ticks: { callback: v => v + ' kg' }
+        }
+      },
+      plugins: {
+        legend: { position: 'top' },
+        tooltip: {
+          callbacks: {
+            label: ctx => ctx.dataset.label + ': ' + ctx.parsed.y.toLocaleString('pt-PT') + ' kg'
+          }
+        }
+      }
+    }
+  });
+
+  const ctx2 = document.getElementById('chartVeolia').getContext('2d');
+  new Chart(ctx2, {
+    type: 'bar',
+    data: {
+      labels: ['Cartão', 'Plástico', 'Vidro', 'Total (m³)'],
+      datasets: [
+        {
+          label: '1.º Trimestre',
+          data: [3.00, 2.40, 0.36, 5.76],
+          backgroundColor: '#93c5fd',
+          borderRadius: 4
+        },
+        {
+          label: '2.º Trimestre',
+          data: [4.20, 1.80, 0.54, 6.54],
+          backgroundColor: '#0369a1',
+          borderRadius: 4
+        }
+      ]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      scales: {
+        y: {
+          beginAtZero: true,
+          ticks: { callback: v => v + ' m³' }
+        }
+      },
+      plugins: {
+        legend: { position: 'top' },
+        tooltip: {
+          callbacks: {
+            label: ctx => ctx.dataset.label + ': ' + ctx.parsed.y.toFixed(2).replace('.', ',') + ' m³'
+          }
+        }
+      }
+    }
+  });
+</script>
+
+</body>
+</html>
