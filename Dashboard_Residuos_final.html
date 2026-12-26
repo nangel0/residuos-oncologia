@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Relatório de Resíduos | Oncologia Médica Faro | Jan–Set 2026 (Q1–Q3)</title>
+  <title>Relatório de Resíduos | Oncologia Médica Faro | Jan–Set 2026</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
   <style>
     :root {
@@ -268,7 +268,7 @@
       <h1>Relatório de Produção de Resíduos Hospitalares</h1>
       <p>Serviço de Oncologia Médica e Cuidados Paliativos · ULS do Algarve – Unidade Hospitalar de Faro</p>
     </div>
-    <div class="badge">Q1 – Q3 2026 (Jan – Set)</div>
+    <div class="badge">1.º ao 3.º Trimestre 2026 (Jan – Set)</div>
   </div>
 </header>
 
@@ -278,7 +278,7 @@
     <div class="win-card">
       <div class="win-label">1. Redução Grupo I/II · SIEs (kg)</div>
       <div class="win-value">−11,7%</div>
-      <div class="win-sub">Queda de <strong>4.784,9 kg (Q1)</strong> para <strong>4.226,2 kg (Q3)</strong> (−558,7 kg)</div>
+      <div class="win-sub">Queda de <strong>4.784,9 kg (1.º Trim.)</strong> para <strong>4.226,2 kg (3.º Trim.)</strong> (−558,7 kg)</div>
       <span class="win-pill">✓ Meta 6 meses (≥ 10%) superada</span>
     </div>
 
@@ -292,14 +292,14 @@
     <div class="win-card blue">
       <div class="win-label">3. Recicláveis · Veolia (m³ · quota 3%)</div>
       <div class="win-value">+13,5%</div>
-      <div class="win-sub">Aumento de <strong>5,76 m³ (Q1)</strong> para <strong>6,54 m³ (Q2)</strong> (12,30 m³ no sem.)</div>
+      <div class="win-sub">Aumento de <strong>5,76 m³ (1.º Trim.)</strong> para <strong>6,54 m³ (2.º Trim.)</strong> (12,30 m³ no sem.)</div>
       <span class="win-pill">Série independente em m³</span>
     </div>
   </section>
 
   <section class="card">
     <h2>Evolução Mensal do Grupo I/II — Resíduos Indiferenciados (kg)</h2>
-    <p class="card-subtitle">Escala isolada para evidenciar a queda contínua de <strong>1.608,9 kg (Jan)</strong> para <strong>1.314,0 kg (Set)</strong> (−18,3%), claramente abaixo da média mensal do Q1 (<strong>1.595,0 kg</strong>) e da meta de redução de 10% (<strong>1.435,5 kg</strong>).</p>
+    <p class="card-subtitle">Escala isolada para evidenciar a queda contínua de <strong>1.608,9 kg (Jan)</strong> para <strong>1.314,0 kg (Set)</strong> (−18,3%), claramente abaixo da média mensal do 1.º Trimestre (<strong>1.595,0 kg</strong>) e da meta de redução de 10% (<strong>1.435,5 kg</strong>).</p>
     <div class="chart-box">
       <canvas id="chartGrupo12"></canvas>
     </div>
@@ -334,7 +334,7 @@
         <canvas id="chartVeolia"></canvas>
       </div>
       <p style="font-size:0.82rem; color:var(--muted); margin-top:10px;">
-        <strong>Referência histórica interna (Prensa Q1):</strong> 280 kg (150 kg papel/cartão · 70 kg plástico · 60 kg vidro) — mantida como baseline isolado em kg.
+        <strong>Referência histórica interna (Prensa — 1.º Trim.):</strong> 280 kg (150 kg papel/cartão · 70 kg plástico · 60 kg vidro) — mantida como linha de base isolada em kg.
       </p>
     </div>
   </section>
@@ -396,7 +396,7 @@
   </section>
 
   <section class="methodology-note">
-    <strong>Nota Metodológica:</strong> Por rigor analítico, não foram efetuadas conversões entre quilogramas (kg) e metros cúbicos (m³). A evolução da redução de resíduos indiferenciados baseia-se exclusivamente nos registos em <strong>kg</strong> dos SIEs, enquanto a valorização de recicláveis acompanha as guias oficiais da Veolia em <strong>m³</strong> (mantendo-se o registo interno da prensa em kg do Q1 apenas como referência basal histórica).
+    <strong>Nota Metodológica:</strong> Por rigor analítico, não foram efetuadas conversões entre quilogramas (kg) e metros cúbicos (m³). A evolução da redução de resíduos indiferenciados baseia-se exclusivamente nos registos em <strong>kg</strong> dos SIEs, enquanto a valorização de recicláveis acompanha as guias oficiais da Veolia em <strong>m³</strong> (mantendo-se o registo interno da prensa em kg do 1.º Trimestre apenas como referência basal histórica).
   </section>
 
 </main>
@@ -425,7 +425,7 @@
           tension: 0.25
         },
         {
-          label: 'Média Mensal Q1 — Baseline (1.595,0 kg)',
+          label: 'Média Mensal 1.º Trim. — Linha de Base (1.595,0 kg)',
           data: Array(9).fill(1595.0),
           borderColor: '#64748b',
           borderWidth: 2,
@@ -472,13 +472,13 @@
       labels: ['Cartão', 'Plástico', 'Vidro', 'Total (m³)'],
       datasets: [
         {
-          label: '1.º Trimestre (Q1)',
+          label: '1.º Trimestre',
           data: [3.00, 2.40, 0.36, 5.76],
           backgroundColor: '#93c5fd',
           borderRadius: 4
         },
         {
-          label: '2.º Trimestre (Q2)',
+          label: '2.º Trimestre',
           data: [4.20, 1.80, 0.54, 6.54],
           backgroundColor: '#0369a1',
           borderRadius: 4
