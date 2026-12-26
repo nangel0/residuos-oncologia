@@ -9,7 +9,7 @@ Repositório dedicado à monitorização evolutiva, análise de indicadores e tr
 ## 📊 Dashboards Interativos
 
 - **Relatório Acumulado (1.º ao 3.º Trimestre 2026 — Jan a Set):**  
-  👉 [Abrir Dashboard Q1–Q3 2026](https://nangel0.github.io/residuos-oncologia/Dashboard_Residuos_Q1_Q3_2026_Oncologia_Faro.html)
+  👉 [Abrir Dashboard Final (1.º ao 3.º Trim. 2026)](https://nangel0.github.io/residuos-oncologia/Dashboard_Residuos_final.html)
 - **Relatório Inicial / Baseline (1.º Trimestre 2026 — Jan a Mar):**  
   👉 [Abrir Dashboard Q1 2026 (v2)](https://nangel0.github.io/residuos-oncologia/Dashboard_Residuos_Q1_2026_Oncologia_Faro_v2.html)
 
